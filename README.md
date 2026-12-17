@@ -86,6 +86,8 @@ Start with [Five Years at Oracle](https://sughoshdixit.com/blogs/five-years-at-o
 
 [![Sughosh’s GitHub contributions by day over the last 31 days](https://gitshine.com/graph?username=SughoshDixit&theme=tokyo-night&days=31&area=true&hide_border=true&custom_title=Contributions%20over%20the%20last%2031%20days)](https://github.com/SughoshDixit#contribution-activity)
 
+[![Animated snake eating the squares on Sughosh’s GitHub contribution calendar for the past year](https://gitshine.com/card/SughoshDixit?layout=snake)](https://github.com/SughoshDixit#contribution-activity)
+
 ### Trophy cabinet
 
 [![GitHub trophies for languages, account age, repositories, and commits](https://github-trophies.vercel.app/?username=SughoshDixit&theme=tokyonight&title=MultiLanguage,LongTimeUser,Repositories,Commits&column=4&no-frame=true)](https://github.com/lucthienphong1120/github-trophies)
