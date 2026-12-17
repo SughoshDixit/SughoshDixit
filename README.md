@@ -109,6 +109,15 @@ Each star is a day I contributed on GitHub. The five brightest mark my busiest d
 </details>
 
 <details>
+<summary>My contribution city in 3D</summary>
+
+Each block is a day. More contributions, taller buildings.
+
+[![Sughosh’s last year of GitHub contributions shown as a 3D city](https://gitshine.com/card/SughoshDixit?layout=city)](https://gitshine.com/stats/SughoshDixit)
+
+</details>
+
+<details>
 <summary>GitHub stats and languages in my public repositories</summary>
 
 ![Sughosh’s public GitHub stats](https://github-readme-stats.vercel.app/api?username=SughoshDixit&show_icons=true&theme=tokyonight)
