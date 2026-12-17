@@ -99,14 +99,11 @@ Start with [Five Years at Oracle](https://sughoshdixit.com/blogs/five-years-at-o
   </picture>
 </a>
 
-<details>
-<summary>My year in stars</summary>
+### My year in stars
 
 Each star is a day I contributed on GitHub. The five brightest mark my busiest days.
 
 [![Sughosh’s last year of GitHub activity drawn as monthly constellations](https://gitshine.com/card/SughoshDixit?layout=sky)](https://gitshine.com/stats/SughoshDixit)
-
-</details>
 
 ### My contribution city in 3D
 
