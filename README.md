@@ -84,12 +84,27 @@ Start with [Five Years at Oracle](https://sughoshdixit.com/blogs/five-years-at-o
 
 ## GitHub activity
 
+[![Sughosh’s GitHub contributions by day over the last 31 days](https://gitshine.com/graph?username=SughoshDixit&theme=tokyo-night&days=31&area=true&hide_border=true&custom_title=Contributions%20over%20the%20last%2031%20days)](https://github.com/SughoshDixit#contribution-activity)
+
+### Trophy cabinet
+
+[![GitHub trophies for languages, account age, repositories, and commits](https://github-trophies.vercel.app/?username=SughoshDixit&theme=tokyonight&title=MultiLanguage,LongTimeUser,Repositories,Commits&column=4&no-frame=true)](https://github.com/lucthienphong1120/github-trophies)
+
 <a href="https://github.com/SughoshDixit#contribution-activity">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SughoshDixit&amp;theme=github-dark-blue&amp;hide_border=true">
     <img src="https://streak-stats.demolab.com?user=SughoshDixit&amp;theme=default&amp;hide_border=true" alt="GitHub contribution totals and streaks for SughoshDixit" width="495">
   </picture>
 </a>
+
+<details>
+<summary>My year in stars</summary>
+
+Each star is a day I contributed on GitHub. The five brightest mark my busiest days.
+
+[![Sughosh’s last year of GitHub activity drawn as monthly constellations](https://gitshine.com/card/SughoshDixit?layout=sky)](https://gitshine.com/stats/SughoshDixit)
+
+</details>
 
 <details>
 <summary>GitHub stats and languages in my public repositories</summary>
