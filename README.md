@@ -1,113 +1,59 @@
-# 👋 Hi, I'm Sughosh Dixit!
+# Sughosh Dixit
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Sughosh%20Dixit&fontSize=70&animation=fadeIn&fontAlignY=35" alt="Header" />
-</p>
+**Senior Data Scientist, Product · Oracle Financial Crime & Compliance Management**
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=600&lines=Data+Scientist+@+Oracle;Leading+ML4AML+Development;Liverpool+FC+Enthusiast;Musician+and+Civilizationalist" alt="Typing SVG" />
-  </a>
-</p>
+<a href="https://sughoshdixit.com/about"><img src="./assets/profile-banner.svg" width="960" alt="Abstract illustration of data points resolving into a signal" /></a>
 
-<img align="right" height="270px" width="450px" alt="GIF" src="https://media.giphy.com/media/jQoGptaLixVDC6gGY4/giphy.gif" />
+[Blog](https://sughoshdixit.com/) · [About](https://sughoshdixit.com/about) · [Portfolio](https://sughoshdixit.github.io/) · [LinkedIn](https://www.linkedin.com/in/sughosh-dixit/) · [YouTube](https://www.youtube.com/@sughoshdixit)
 
-### 👨‍💻 About Me
+## What I do at Oracle
 
-Welcome to my digital garden! By day, I lead **ML4AML (Machine Learning for Anti-Money Laundering)** product development at **Oracle**, building scalable AI solutions for enterprise financial systems. By night, I'm a long-form writer, exploring the intersections of robust statistics, Vedic studies, and the beautiful game.
+I lead **ML4AML** product development at Oracle, building machine learning for anti-money laundering. My work brings robust statistics and scalable ML pipelines into financial crime detection. Before moving into data science, I worked in Oracle Cloud consulting, building ETL pipelines, BI reports, APEX apps, and digital assistants.
 
----
+I hold an **M.Tech in Data Science & Engineering from BITS Pilani**. Outside my day job, I experiment with LoRA and ComfyUI, play football, make music, and write about Vedic studies and life in India. I'm a Liverpool supporter.
 
-### 🚀 Professional Journey
+### How I approach applied ML
 
-- **Oracle**: Leading ML4AML product development & previously Cloud Consultant.
-- **Siemens**: Former Full Stack Developer building industrial automation solutions.
-- **BITS Pilani**: M.Tech in Data Science & Engineering.
-- **Achievements**: Multiple Hackathon wins (Top 15 @ Rakathon), Generative AI expert (LoRA, ComfyUI).
+```mermaid
+flowchart LR
+    A["Understand the data"] --> B["Model the signal"]
+    B --> C["Evaluate what's detected"]
+    C --> D["Scale the pipeline"]
+```
 
----
+**Tools I work with** · Python, R, pandas, scikit-learn, SQL and PL/SQL, Oracle Cloud Infrastructure
 
-### 📺 Featured: Football & AI
+## Selected work
 
-<p align="center">
-  <a href="https://www.youtube.com/playlist?list=PL6OvmCeVVrDs8KFSnt2jGxWs4_oU0Em7O">
-    <img src="https://img.youtube.com/vi/vX5sqN4Wl78/0.jpg" alt="Football Highlights" width="400" style="border-radius:10px;" />
-  </a>
-  <br />
-  <b>⚽ Scored a Goal, Let AI Drop the Beat! (Football Playlist)</b>
-</p>
+| Project | What you’ll find |
+| --- | --- |
+| [Sughosh’s Chronicles](https://sughoshdixit.com/) · [Source](https://github.com/SughoshDixit/Blog) | My Next.js blog on data science, football, Vedic studies, and life in India. |
+| [Video Activity Recognition](https://github.com/SughoshDixit/Video-Activity-Recognition-using-CNN---LSTM) | A computer vision project using CNNs and LSTMs to classify activities in video. |
+| [Football & AI](https://www.youtube.com/playlist?list=PL6OvmCeVVrDs8KFSnt2jGxWs4_oU0Em7O) | My football highlights set to AI-generated music. |
 
----
+## Writing
 
-### ✍️ Latest Blog Posts
+Start with [Five Years at Oracle](https://sughoshdixit.com/blogs/five-years-at-oracle-from-cloud-analyst-to-data-scientist) for my path from cloud consulting into product data science, or browse my [curated reading paths](https://sughoshdixit.com/learning-path).
+
+### Latest from the blog
+
 <!-- BLOG-POST-LIST:START -->
+- [Eetha Movie Review: Shraddha Kapoor Shines in a Heartfelt Tribute to Lavani Legend Vithabai](https://sughoshdixit.com/blogs/eetha-movie-review-shraddha-kapoor-shines-in-a-heartfelt-tribute-to-lavani-legend-vithabai)
+- [Dopamine Detox by Thibaut Meurisse — Book Notes &amp; Honest Critique](https://sughoshdixit.com/blogs/dopamine-detox-by-thibaut-meurisse-book-notes-and-honest-critique)
+- [Why Do We Go to the Gym? Rented Discipline vs. Real Stamina](https://sughoshdixit.com/blogs/why-do-we-go-to-the-gym-rented-discipline-vs.-real-stamina)
 - [Titan&#39;s Horological Revolution: Business Strategy Lessons from Xerxes Desai &amp; JRD Tata](https://sughoshdixit.com/blogs/titan's-horological-revolution-business-strategy-lessons-from-xerxes-desai-and-jrd-tata)
-- [Dr. Vinayak Damodar Savarkar — The Underrated Colossus of Bharat&#39;s Freedom Struggle](https://sughoshdixit.com/blogs/dr.-vinayak-damodar-savarkar-the-underrated-colossus-of-bharat's-freedom-struggle)
-- [Why Support Liverpool F.C? The Beautiful Game vs The Lazy Game](https://sughoshdixit.com/blogs/why-support-liverpool-f.c-the-beautiful-game-vs-the-lazy-game)
-- [India in a Shifting Global Order — Book Notes](https://sughoshdixit.com/blogs/india-in-a-shifting-global-order-book-notes)
-- [Gratitude for Being Born in the Ancient Civilization of Bharatavarsha](https://sughoshdixit.com/blogs/gratitude-for-being-born-in-the-ancient-civilization-of-bharatavarsha)
+- [Stop Defending Hindu Rituals with Pseudoscience](https://sughoshdixit.com/blogs/stop-defending-hindu-rituals-with-pseudoscience)
 <!-- BLOG-POST-LIST:END -->
 
----
+[Browse the archive](https://sughoshdixit.com/archive) · [Subscribe via RSS](https://sughoshdixit.com/rss.xml)
 
-### 🛠️ Tech Expertise & Skills
+## GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SughoshDixit&theme=tokyonight&layout=compact" alt="Top Languages" />
-</p>
+<a href="https://github.com/SughoshDixit#contribution-activity">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SughoshDixit&amp;theme=github-dark-blue&amp;hide_border=true">
+    <img src="https://streak-stats.demolab.com?user=SughoshDixit&amp;theme=default&amp;hide_border=true" alt="GitHub contribution totals and streaks for SughoshDixit" width="495">
+  </picture>
+</a>
 
-#### 🤖 Data Science & ML
-![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-#### 🌐 Web & Engineering
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-### 📊 GitHub Insights
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SughoshDixit&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SughoshDixit&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SughoshDixit&theme=tokyo-night" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SughoshDixit&theme=tokyonight&no-frame=true&column=4" alt="Trophies" />
-</p>
-
----
-
-### 🎈 Fun Facts
-
-- 🌠 **Amateur Astronomer**: I love gazing at the stars and understanding the universe.
-- 📖 **Civilizationalist**: Passionate about rewriting the narrative of Bharat's rich history.
-- ⚽ **Heavy Metal Football**: Inspired by Jurgen Klopp and Steven Gerrard. Liverpool isn't just a club; it's a philosophy.
-
----
-
-### 📫 Connect with me
-
-<p align="left">
-  <a href="https://sughoshdixit.com" target="blank"><img src="https://img.shields.io/badge/Website-sughoshdixit.com-0e75b6?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/sughoshdixit" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Sughosh_Dixit-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/SughoshDixit" target="blank"><img src="https://img.shields.io/badge/Twitter-@SughoshDixit-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://www.youtube.com/@sughoshdixit" target="blank"><img src="https://img.shields.io/badge/YouTube-@sughoshdixit-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SughoshDixit&label=Profile%20views&color=0e75b6&style=flat" alt="Views" />
-</p>
+[Explore my repositories](https://github.com/SughoshDixit?tab=repositories)

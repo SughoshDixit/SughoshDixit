@@ -1,17 +1,25 @@
-name: Latest blog post workflow
+name: Refresh profile blog posts
+
 on:
-  schedule: # Run workflow automatically
-    - cron: '0 * * * *' # Runs every hour
-  workflow_dispatch: # Run workflow manually (for testing)
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: profile-blog-posts
+  cancel-in-progress: false
 
 jobs:
-  update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
+  update-readme:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
-      - name: Pull in rss feed
-        uses: gautamkrishnar/blog-post-workflow@master
+      - name: Check out profile repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Refresh posts from Sughosh's Chronicles
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
-          feed_list: "https://sughoshdixit.com/api/feed"
+          feed_list: https://sughoshdixit.com/rss.xml
+          max_post_count: 5
+          commit_message: Refresh profile blog posts

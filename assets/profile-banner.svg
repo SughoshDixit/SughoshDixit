@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="192" viewBox="0 0 960 192">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#19152b"/>
+      <stop offset="1" stop-color="#302042"/>
+    </linearGradient>
+    <linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="920" y2="0">
+      <stop stop-color="#9582bf" stop-opacity=".42"/>
+      <stop offset=".48" stop-color="#d7a5d9"/>
+      <stop offset="1" stop-color="#ffc184"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#e8d6fc" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="192" rx="16" fill="url(#background)"/>
+  <rect x="1" y="1" width="958" height="190" rx="15" fill="url(#grid)" stroke="#b499d8" stroke-opacity=".34"/>
+  <g fill="#bda9ed" opacity=".62">
+    <circle cx="49" cy="118" r="3"/><circle cx="68" cy="72" r="2"/><circle cx="91" cy="140" r="3"/>
+    <circle cx="108" cy="102" r="4"/><circle cx="133" cy="58" r="3"/><circle cx="151" cy="113" r="2"/>
+    <circle cx="166" cy="140" r="2"/><circle cx="174" cy="84" r="4"/><circle cx="193" cy="98" r="2"/>
+    <circle cx="219" cy="65" r="3"/><circle cx="230" cy="127" r="3"/><circle cx="253" cy="87" r="2"/>
+    <circle cx="274" cy="118" r="4"/><circle cx="305" cy="77" r="3"/><circle cx="328" cy="112" r="3"/>
+    <circle cx="361" cy="97" r="3"/><circle cx="395" cy="123" r="2"/><circle cx="424" cy="99" r="2"/>
+  </g>
+  <path d="M48 105C107 104 124 87 177 89S265 123 322 112 409 74 465 87 540 143 594 121 675 47 726 60 812 104 912 41"
+        fill="none" stroke="url(#signal)" stroke-width="14" opacity=".09"/>
+  <path d="M48 105C107 104 124 87 177 89S265 123 322 112 409 74 465 87 540 143 594 121 675 47 726 60 812 104 912 41"
+        fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M48 144C148 148 209 129 294 140S409 150 476 128 565 110 621 126 710 146 777 125 858 78 912 84"
+        fill="none" stroke="#d7a5d9" stroke-width="1.5" stroke-dasharray="4 6" opacity=".54"/>
+  <g fill="#ffc184" stroke="#392542" stroke-width="3">
+    <circle cx="465" cy="87" r="5"/><circle cx="594" cy="121" r="6"/>
+    <circle cx="726" cy="60" r="6"/><circle cx="912" cy="41" r="7"/>
+  </g>
+</svg>
